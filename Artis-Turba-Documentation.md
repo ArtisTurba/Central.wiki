@@ -4,7 +4,7 @@
 
 *Also note that Artis and all future ERC-20 roll-outs will be based on the same Ethereum wallet.
 
-![Image 1 User Account Dashboard](https://github.com/ArtisTurba/Documentation-Images/blob/master/ARTIS%20%237%20Wallet%20Import%20Successful.PNG)
+![Image 1 User Account Dashboard](https://github.com/ArtisTurba/Documentation-Images/blob/master/ARTIS%20%238%20User%20Account%20Dashboard.PNG)
 
 ***
 ## Create Wallet (Bitcoin Wallet as Example)
@@ -36,6 +36,6 @@ When clicking on “Import Wallet” the following pop-up box appears called “
  
 Once the Ethereum wallet has been imported its balances will show in the user-account dashboard. 
 
-![](https://github.com/ArtisTurba/Documentation-Images/blob/master/ARTIS%20%237%20Wallet%20Import%20Successful.PNG) 
+![](https://github.com/ArtisTurba/Documentation-Images/blob/master/ARTIS%20%238%20User%20Account%20Dashboard.PNG) 
 
 
